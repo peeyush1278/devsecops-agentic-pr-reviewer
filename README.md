@@ -4,7 +4,7 @@ An autonomous DevSecOps code review platform powered by a stateful multi-agent L
 
 ---
 
-## 🏗️ System Design & Architecture
+##  System Design & Architecture
 
 The following diagram illustrates the flow of a pull request review, from the developer's push trigger on GitHub to the final consolidated review comment:
 
@@ -79,7 +79,7 @@ The following diagram illustrates the flow of a pull request review, from the de
 
 ---
 
-## ✨ Features
+## Features
 
 *   **100% Free Setup:** Built to use Gemini's free tier and free cloud-hosting services.
 *   **AST Regex Parsing:** Targets only newly modified code lines, preventing alert fatigue on existing code bases.
@@ -88,7 +88,7 @@ The following diagram illustrates the flow of a pull request review, from the de
 
 ---
 
-## 📁 Directory Structure
+## Directory Structure
 
 ```text
 devsecops_pr_reviewer/
@@ -104,7 +104,7 @@ devsecops_pr_reviewer/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Installation
 
@@ -190,7 +190,7 @@ curl -X POST "http://127.0.0.1:8000/webhook" \
 
 ---
 
-## ☁️ Free Cloud Deployment
+## Free Cloud Deployment
 
 To host this service 100% free:
 1.  **Render Free Tier:** Deploy as a Web Service running FastAPI. Render automatically provisions HTTPS endpoints.
