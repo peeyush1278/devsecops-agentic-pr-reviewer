@@ -1,0 +1,11 @@
+# FastAPI for the webhook server
+fastapi>=0.110.0
+uvicorn>=0.28.0
+
+# LLM & Agent integration
+langgraph>=0.0.30
+google-genai
+
+# HTTP requests and environment management
+requests>=2.31.0
+python-dotenv>=1.0.1
