@@ -189,10 +189,3 @@ curl -X POST "http://127.0.0.1:8000/webhook" \
 ```
 
 ---
-
-## Free Cloud Deployment
-
-To host this service 100% free:
-1.  **Render Free Tier:** Deploy as a Web Service running FastAPI. Render automatically provisions HTTPS endpoints.
-2.  **Hugging Face Spaces:** Create a new Docker space, copy the repository, and set `GEMINI_API_KEY` and `GITHUB_TOKEN` inside the space's environment settings.
-3.  **GitHub Webhook Config:** Add the deployed URL endpoint (e.g., `https://your-app.onrender.com/webhook`) to your GitHub repository settings under Webhooks. Select `application/json` as content type and check the **Pull requests** event trigger.
